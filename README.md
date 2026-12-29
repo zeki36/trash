@@ -184,30 +184,7 @@ python -m src.run_all --mode full
 | `simple_cnn` *(Baseline)* | %74.21 | 0.7363 | 0.9432 | 0.6857 | 2.36 | 0.97 | 1030.8 |
 | `hog_svm` *(Baseline)* | %70.79 | 0.6939 | 0.9345 | 0.6154 | 24.05 | — | — |
 
-Tam rapor: [FINAL_REPORT.md](report/FINAL_REPORT.md) | Sunum taslağı: [PRESENTATION_OUTLINE.md](report/PRESENTATION_OUTLINE.md)
-
----
-
-## 6. Ders Gereksinimleri Kontrol Listesi
-
-- [x] Problem tanımı ve motivasyon (`README.md`, `report/FINAL_REPORT.md`)
-- [x] TrashNet veri seti, kaynakça ve stratified %70/%15/%15 bölümleme (test seti izole)
-- [x] Keşifsel veri analizi (EDA): örnek görseller, sınıf dağılımı, RGB histogram, korelasyon matrisi
-- [x] Ön işleme gerekçeleri: resize, ImageNet norm, augmentation, Mixup/CutMix, Class Weights
-- [x] En az 1 baseline (3 adet: `HOG+SVM`, `HOG+Random Forest`, sıfırdan `SimpleCNN`)
-- [x] En az 2 derin öğrenme modeli (`ResNet-50`, `MobileNetV3-Small/Large`, `EfficientNet-B0`, `ViT-B/16`)
-- [x] Kontrollü deneysel çalışma (≥3 faktör: 5 faktör çalıştırıldı ve analiz edildi)
-- [x] Kapsamlı metrikler: Accuracy, Precision, Recall, F1, Confusion Matrix, ROC-AUC, PR-AUC
-- [x] Eğitim analizi: Train/Val Loss & Accuracy eğrileri, Early Stopping ve Overfitting tanı raporu
-- [x] Ablation çalışması (6 varyant çalıştırıldı ve analiz edildi)
-- [x] Açıklanabilir Yapay Zeka: Grad-CAM (`results/gradcam/`)
-- [x] Zorunlu Hata Analizi: 6 doğru ve 6 hatalı test örneği (`results/errors/`)
-- [x] Reproducibility klasör yapısı, README, `requirements.txt`, seed, donanım & sürüm logları
-- [x] Tamamlanmış Final Rapor (17 bölüm) ve Sunum taslağı (10 slayt)
-
----
-
-## 7. Kaynakça
+## 6. Kaynakça
 
 1. Thung, G., & Yang, M. (2016). *Classification of trash for recyclability status*. Stanford University CS229 Project Report.
 2. He, K., Zhang, X., Ren, S., & Sun, J. (2016). *Deep residual learning for image recognition*. CVPR, 770–778.
